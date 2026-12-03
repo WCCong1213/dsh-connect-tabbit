@@ -1,0 +1,5 @@
+# dsh-connect-tabbit bundle：设置页 + 宿主路由。
+# 模型本身由 llm-pi-ai 的两个路由（tabbit / tabbit-task）提供，本插件只负责管理界面。
+- insert:
+    - id: dsh-connect-tabbit
+      name: dsh-connect-tabbit
